@@ -9,6 +9,8 @@
 }
 html {
     font-size: 62.5%;
+    scroll-padding-top: 80px;
+    scroll-behavior: smooth;
 }
 body{
     width: 100%;
@@ -30,6 +32,7 @@ header {
     justify-content: space-between;
     align-items: center;
     z-index: 100;
+    
  }
 .logo{
    font-size: 3rem;
@@ -50,12 +53,17 @@ nav a {
     margin-left: 4rem;
     font-weight: 500;
     transition: 0.3s ease;
+    display: inline-block;
+    transition: transform 0.3s ease, 
+    
+
 
 }
 nav a:hover,
 nav a.active{
     color:rgb(0, 0, 0);
     border-bottom: 3px solid rgb(0, 0, 0);
+    transform: translateY(10px);
 
 }
 section {
@@ -95,6 +103,9 @@ span{
     width: 60vh;
     cursor: pointer;
     transition: 0.3s ease;
+    border: 8px solid rgb(114, 190, 0);
+    
+
 
  }
  .home-img img:hover{
@@ -244,6 +255,7 @@ span{
         .home-img img{
             width: 50vw;
             margin-top: 4rem;
+            border: 8px solid rgb(100, 158, 12);
 
 
         }
@@ -294,6 +306,7 @@ span{
         font-size: 1.8rem;
         line-height: 1.7;
         color: white;
+       
         
       }
       #contato a {
@@ -306,5 +319,6 @@ span{
         color: white;
         text-decoration: underline;
       }
+
 
      
